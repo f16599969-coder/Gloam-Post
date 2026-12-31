@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#091b29"><meta name="description" content="Two letters before curfew. Carry the midnight mail past three mechanical owls. Read their next sweep, slip between the shelves and find your way to the roof.">
+<meta property="og:image" content="https://f16599969-coder.github.io/Gloam-Post/title.png"><meta property="og:title" content="Gloam Post • The Midnight Archive">
+<meta name="referrer" content="no-referrer">
+<title>Gloam Post • The Midnight Archive</title>
+<style>*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{color-scheme:light}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.mountain{--base:#f5f1e7;--ink:#0a2d38;--body:#355765;--rule:#c6c9bf;--accent:#005d61;--pop:#ffbc56;--ember:#e16831;--line:#d3d8d1;--solid:#fffaf0;--tag:#133e49;--btn:#08333c;--btntext:#fff7da;--bad:#b13925;--heading:"Arial Black",Impact,sans-serif;--wh:#fdfbf6;--soft:#e3ece6}
+.post{color-scheme:dark;--base:#091b29;--ink:#ffe8b7;--body:#c2d2d5;--rule:#41535e;--accent:#78e7cd;--pop:#face80;--ember:#70ead0;--line:#394f5f;--solid:#102836;--tag:#f8d096;--btn:#ffcf80;--btntext:#142538;--bad:#ff947e;--heading:Georgia,serif;--wh:#102836;--soft:#12313c;background-image:radial-gradient(ellipse at 64% 5%,#193a4c 0,transparent 48%)}
+main{max-width:1512px;padding:0 clamp(24px,5.8vw,94px);margin:auto}
+a{color:inherit;text-decoration:none}
+a:focus-visible,video:focus-visible,button:focus-visible{outline:3px solid var(--ember);outline-offset:5px}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+header,footer,.heading,nav,.logotype,figcaption,.cta,.genre,.choices button{display:flex;align-items:center}
+header,footer,figcaption,.choices button,.heading{justify-content:space-between}
+header{height:84px;border-bottom:1px solid var(--rule)}
+.logotype{gap:14px;font-size:14px;text-transform:uppercase;font-weight:800;letter-spacing:.14em}
+.logotype svg{width:43px;height:44px}
+.post .logotype{font-family:Georgia,serif;font-size:15px;letter-spacing:.11em}
+nav{gap:clamp(18px,3vw,48px);font-weight:600;font-size:15px}
+.spot,.decision,.notes{display:grid;align-items:center;gap:clamp(38px,5vw,86px);padding:clamp(48px,5.25vw,88px) 0}
+.spot{grid-template-columns:36fr 64fr}
+.genre,.heading{font-size:13px;font-weight:750;letter-spacing:.115em;text-transform:uppercase}
+.genre{color:var(--accent);gap:12px;flex-wrap:wrap}
+.genre b{background:var(--ember);width:12px;height:12px;transform:rotate(45deg)}
+.genre i{width:18px;height:1px;background:var(--body)}
+h1,h2,h3,p,figure,ul{margin:0}
+h1{font:900 clamp(57px,6vw,98px)/1.04 var(--heading);letter-spacing:-.075em;margin:.2em 0 .25em -.038em}
+.post h1{font-size:clamp(50px,5.64vw,88px);letter-spacing:-.055em;font-weight:500}
+h2{font:800 clamp(22px,1.8vw,30px)/1.18 "Segoe UI",system-ui,sans-serif;letter-spacing:-.026em}
+.post h2{font:normal clamp(23px,2vw,32px)/1.18 Georgia,serif}
+p{font-size:clamp(16px,1.19vw,18px);line-height:1.6;margin:16px 0 0;color:var(--body);text-wrap:pretty}
+.story p{max-width:38ch}
+.cta{display:inline-flex;min-height:54px;gap:30px;background:var(--btn);color:var(--btntext);padding:12px 22px;margin:30px 0 0;font-size:16px;font-weight:700;border-radius:5px;transition:transform .2s}
+.cta span{font-size:22px}
+.cta:hover{transform:translateY(-2px);text-decoration:none}
+figure{min-width:0}
+.playback,figure>a{background:#071b29;display:block;line-height:0;border-radius:8px;overflow:hidden}
+.film{filter:drop-shadow(0 10px 22px #03182610)}
+.post .playback,.post figure>a{outline:1px solid #9e8763;outline-offset:4px}
+video,img{display:block;width:100%;height:auto}
+video{aspect-ratio:8/5;object-fit:contain}
+figcaption{gap:14px;padding:15px 1px 0;color:var(--body);font-size:14px;line-height:1.5}
+figcaption strong{color:var(--ink);font-weight:650}
+figcaption a{color:var(--accent);font-weight:700;white-space:nowrap;margin-left:auto}
+.heading{gap:24px;font-size:12px;color:var(--tag)}
+.heading b{flex:1;border-top:1px solid var(--rule)}
+#moment{scroll-margin-top:30px}
+.decision{grid-template-columns:60fr 40fr;padding:48px 0 70px;gap:clamp(34px,4vw,60px)}
+article h2,.post article h2{font-size:clamp(27px,2.35vw,39px)}
+article p{margin-top:12px}
+.choices{display:grid;gap:9px;margin:24px 0 20px}
+.choices button{min-height:53px;color:var(--ink);background:var(--wh);padding:12px 15px;font:600 16px/1.3 "Segoe UI",system-ui,sans-serif;border:1px solid var(--rule);border-radius:6px;text-align:left;gap:14px;cursor:pointer;transition:border-color .15s,background .15s}
+.choices button:is(:hover,[aria-pressed=true]){border-color:var(--accent);background:var(--soft)}
+kbd{color:var(--accent);font:600 14px/1.3 "Consolas",monospace;white-space:nowrap}
+#answer{padding:0 0 0 16px;border-left:3px solid var(--line);min-height:95px;line-height:1.3}
+#answer.clear{border-color:var(--accent)}
+#answer.miss{border-color:var(--bad)}
+#answer.clear h3{color:var(--accent)}
+#answer.miss h3{color:var(--bad)}
+#answer p{margin-top:7px;font-size:16px;line-height:1.5}
+h3{font-size:19px}
+.notes{grid-template-columns:42fr 58fr;align-items:start;padding:44px 0 66px}
+ul{list-style:none;padding:0}
+li{position:relative;line-height:1.48;color:var(--body);padding:12px 0 12px 26px;border-bottom:1px solid var(--line)}
+li:first-child{padding-top:0}
+li:before{content:'◆';font-size:11px;line-height:2.15;position:absolute;left:0;color:var(--ember)}
+footer{border-top:1px solid var(--rule);padding:30px 0 36px;font-size:13px;color:var(--body);gap:14px;flex-wrap:wrap}
+footer span:first-child{font-weight:700;color:var(--ink)}
+@media(max-width:1090px){
+ main{padding:0 4vw}
+ .genre{letter-spacing:.07em;font-size:11px}
+ .spot{gap:30px;grid-template-columns:38fr 62fr}
+ h1{font-size:6.1vw}
+ .post h1{font-size:5.98vw}
+ .story h2,.post .story h2{font-size:21px}
+ .choices button{font-size:15px}
+ .decision{grid-template-columns:56fr 44fr}
+ figcaption{font-size:13px;gap:9px}
+}
+@media(max-width:850px){
+ main{padding:0 5vw}
+ header{height:68px}
+ .logotype,.post .logotype{font-size:12px;gap:9px}
+ .logotype svg{width:33px}
+ nav{font-size:14px}
+ .spot,.decision,.notes{grid-template-columns:1fr;gap:25px;padding:34px 0 46px}
+ .story p{max-width:55ch;margin-top:10px}
+ h1,.post h1{font-size:clamp(53px,11vw,75px);line-height:1.04;margin:.14em 0 .22em -.04em}
+ .cta{min-height:42px;padding:6px 15px;margin-top:19px;font-size:15px}
+ .decision>article{display:contents}
+ .decision{grid-template-areas:"title" "para" "pic" "choices" "answer";gap:16px}
+ .decision article h2{grid-area:title}
+ .decision article>p{grid-area:para;margin:0}
+ .decision figure{grid-area:pic}
+ .decision .choices{grid-area:choices;margin:0}
+ .decision #answer{grid-area:answer}
+ .heading{font-size:11px;gap:12px}
+ figure{width:100%}
+ footer span:nth-child(2){width:100%;order:3}
+}
+@media(max-width:540px){
+ header{height:62px}
+ .logotype span{font-size:0}
+ .logotype svg{width:38px}
+ nav{font-size:14px;gap:24px}
+ .genre{font-size:11.5px}
+ figcaption{font-size:12.5px;flex-wrap:wrap}
+ .film figcaption strong{display:none}
+ .heading{font-size:10.5px;letter-spacing:.04em;gap:7px}
+ #answer p{font-size:15px}
+ .post .playback,.post figure>a{outline-offset:2px}
+ .heading span:last-child{text-align:right}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+</style></head>
+<body class="post">
+<main>
+<header><a href="#screen" aria-label="Gloam Post home" class="logotype"><svg viewBox="0 0 56 50" fill="currentColor" aria-hidden="true"><path d="M1 13h16l5 5H9l6 6h7l3 5H12zm54 0H39l-5 5h13l-6 6h-7l-3 5h13z"/><path d="M13 17h30v21H13z" fill="var(--base)" stroke="currentColor" stroke-width="3"/><path d="m13 18 15 11 15-11M13 37l10-11m20 11L33 26" fill="none" stroke="currentColor" stroke-width="3"/><path d="m25 29 3-3 3 3-3 3z" fill="var(--ember)"/></svg><span>The Midnight Archive</span></a>
+<nav aria-label="Page sections"><a href="#screen">Film</a><a href="#moment">Decision</a><a href="#build">Build</a></nav></header>
+<section id="screen" class="spot">
+<div class="story">
+<div class="genre"><b></b>Stealth puzzle <i></i> Turn based</div>
+<h1>Gloam Post</h1><h2>Two letters before curfew.</h2>
+<p>Carry the midnight mail past three mechanical owls. Read their next sweep, slip between the shelves and find your way to the roof.</p><a class="cta" href="#moment">Choose the last move<span aria-hidden="true">↓</span></a>
+</div>
+<figure class="film">
+<div class="playback"><video id="trailer" poster="title.png" preload="metadata" controls playsinline aria-label="Unreal gameplay for Gloam Post"><source src="preview.mp4" type="video/mp4"><track kind="captions" label="English" srclang="en" src="captions.vtt"></video></div>
+<figcaption><strong>Unreal Engine 5.9</strong><span>Gameplay excerpts · 23.1s</span><a href="preview.mp4">Open MP4 ↗</a></figcaption>
+</figure>
+</section>
+<section id="moment">
+<div class="heading"><span>Try a decision</span><b></b><span>Turn 31  /  Five turns left</span></div>
+<div class="decision"><figure><a id="zoom" href="branch0.png" aria-label="Open full-size frame"><img id="scene" src="branch0.png" width="1280" height="720" alt="The courier on the right of the gate. A dashed red box marks the next beam."></a>
+<figcaption><span id="legend">Recorded decision point</span><a href="branch0.png" id="reset">Reset view ↺</a></figcaption></figure>
+<article><h2>One step from the gate.</h2><p>You have both letters and one Veil. The dashed outline marks the next beam. Can you reach the gate on the left without spending your last charge?</p><div class="choices"><button data-trial="1" aria-pressed="false" aria-controls="answer"><span>Step left</span><kbd title="In-game input">←</kbd></button>
+<button data-trial="2" aria-pressed="false" aria-controls="answer"><span>Use the Veil, then step left</span><kbd title="In-game input">F → ←</kbd></button>
+<button data-trial="3" aria-pressed="false" aria-controls="answer"><span>Wait once, then step left</span><kbd title="In-game input">Space → ←</kbd></button></div>
+<div id="answer" role="status" aria-live="polite" aria-atomic="true"><h3 id="outcome">Compare the endings</h3><p id="explain">Choose an action to reveal its recorded Unreal result.</p></div>
+<noscript><p><a href="branch1.png">First result</a> · <a href="branch2.png">Second result</a> · <a href="branch3.png">Third result</a></p></noscript></article>
+</div></section>
+<section id="build"><div class="heading"><span>Inside the build</span><b></b><span>Windows · Blueprints</span></div>
+<div class="notes"><div><h2>36 turns · 3 patrols · 2 Veils</h2><p>One original game development exercise. The input lab is separate from the playable reference. Tests and a scored playthrough guide accompany the project.</p></div>
+<ul><li>Seven input runs check the gate, head-on contact and both letter orders.</li><li>A separate search checks 116,016 inputs across reachable game states.</li><li>Victory is possible with two, one or zero Veils spent.</li></ul></div></section>
+<footer><span>XiaomanMotionAI</span><span>Original game · Edited footage with game sound effects</span><a href="#screen">Back to film ↑</a></footer>
+</main>
+<script>
+const outcomes=[["Step left","←","Caught in the beam","The gate is open, but a beam sweeps across it. The patrol catches you on turn 32.",false],["Use the Veil, then step left","F → ←","Delivery complete","The Veil blocks the sweep. You escape on turn 32 with no charges left.",true],["Wait once, then step left","Space → ←","One Veil saved","The light moves away. You escape on turn 33 with one charge to spare.",true]],field=id=>document.getElementById(id)
+const opts=[...document.querySelectorAll('[data-trial]')]
+function show(index){
+ let choice=outcomes[index-1],image='branch'+index+'.png'
+ field('scene').src=field('zoom').href=image
+ field('scene').alt=choice?choice[2]+' — '+choice[3]:"The courier on the right of the gate. A dashed red box marks the next beam."
+ field('legend').textContent=choice?'Recorded result · '+choice[0]:'Recorded decision point'
+ field('outcome').textContent=choice?choice[2]:'Compare the endings'
+ field('explain').textContent=choice?choice[3]:'Choose an action to reveal its recorded Unreal result.'
+ field('answer').className=choice?choice[4]?'clear':'miss':''
+ opts.forEach((o,i)=>o.setAttribute('aria-pressed',String(index===i+1)))
+}
+opts.forEach(btn=>btn.onclick=()=>show(+btn.dataset.trial))
+field('reset').onclick=e=>{e.preventDefault();show(0)}
+</script></body></html>
